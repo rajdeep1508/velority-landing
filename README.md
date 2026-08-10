@@ -6,7 +6,7 @@ A modern, responsive landing page built with React, Vite, TypeScript, Tailwind C
 
 ## Live Demo
 
-[View Live Demo](https://velority-landing-arqqwzvkt-rajdeep1509.vercel.app/)
+[View Live Demo](https://velority-landing.vercel.app/)
 
 ## Features
 
